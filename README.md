@@ -1,4 +1,4 @@
-# WaterMelon
+# 🍉WaterMelon
 
 双击 WaterTrackerSetup.exe，即可为当前 Windows 用户安装。
 在开始菜单搜索 WaterMelon启动。启动时打开桌面仪表盘，并在桌面右上方显示可拖动的置顶卡片。
