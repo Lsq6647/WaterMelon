@@ -11,3 +11,10 @@
 - 源码构建方式为在 PowerShell 中执行 .\Build.ps1，生成 WaterTracker.exe 和 WaterTrackerSetup.exe。
 
 
+<img width="976" height="625" alt="image" src="https://github.com/user-attachments/assets/19068a61-6613-4da2-bdbc-9e8de28f992a" />
+
+<img width="281" height="625" alt="image" src="https://github.com/user-attachments/assets/d9bd7f40-011f-4014-ab27-89d757fbf03b" />
+
+<img width="329" height="270" alt="image" src="https://github.com/user-attachments/assets/9408e50f-f497-4331-a86a-0d7a7220e945" />
+
+
